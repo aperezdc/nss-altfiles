@@ -36,7 +36,7 @@
 
 #define ENTNAME_r	CONCAT(ENTNAME,_r)
 
-#define DATAFILE	"/etc/" DATABASE
+#define DATAFILE    ALTFILES_DATADIR "/" DATABASE
 
 #ifdef NEED_H_ERRNO
 # include <netdb.h>

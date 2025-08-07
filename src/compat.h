@@ -74,3 +74,7 @@ fseterr_unlocked(FILE *f)
 #ifndef ALTFILES_MODULE_NAME
 #define ALTFILES_MODULE_NAME altfiles
 #endif /* !ALTFILES_MODULE_NAME */
+
+#ifndef __getline
+#define __getline getline
+#endif

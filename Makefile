@@ -31,6 +31,8 @@ O := $(if $(HANDLE_rpc),     src/nss_altfiles/files-rpc.o)  \
      $(if $(HANDLE_service), src/nss_altfiles/files-service.o)  \
      $(if $(HANDLE_pwd),     src/nss_altfiles/files-pwd.o  src/pwd/fgetpwent_r.o)  \
      $(if $(HANDLE_grp),     src/nss_altfiles/files-grp.o  src/grp/fgetgrent_r.o)   \
+     $(if $(HANDLE_initgroups), src/nss_altfiles/files-initgroups.o) \
+     $(if $(HANDLE_netgrp),  src/nss_altfiles/files-netgrp.o) \
      $(if $(HANDLE_spwd),    src/nss_altfiles/files-spwd.o src/shadow/sgetspent_r.o) \
      $(if $(HANDLE_sgrp),    src/nss_altfiles/files-sgrp.o src/gshadow/sgetsgent_r.o) \
      src/nss_altfiles/nss_fgetent_r.o \

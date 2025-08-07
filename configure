@@ -13,7 +13,7 @@ for var in "$@" ; do
 
 		  --help          This help message.
 		  --prefix=PATH   Installation path prefix [default: /]
-		  --datadir=PATH  Path for runtime data files [default: prefix/lib/]
+		  --datadir=PATH  Path for runtime data files [default: /lib/]
 		  --with-module-name=NAME
 		                  Specify an alternate name for the module [default: altfiles]
 		  --with-types=TYPE1,TYPE2,...

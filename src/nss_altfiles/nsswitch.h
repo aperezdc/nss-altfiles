@@ -20,6 +20,7 @@
 
 /* This is an *internal* header.  */
 
+#include "../compat.h"
 #include <arpa/nameser.h>
 #include <netinet/in.h>
 #include <nss.h>
